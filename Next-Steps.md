@@ -28,7 +28,7 @@ Here's what the syntax might look like to configure your own launcher (using the
 
 This would be able to also support BrowserStack as long as there's an executable you can call that will spin up a browser in the cloud and point to a URL
 
-    browserstack-launch http://myurl.com/
+    browserstack-launch http://myurl.com/ -browser IE7
 
 The other problem with browserstack is the need for proxying, but you can start the proxying process with a command, so add that in and you have
 
