@@ -27,9 +27,13 @@ src_files:
   - ./test/*.js
 ```
 
-preprocessors
+before_tests
 ---
-TBD
+a single shell command to run before tests start
+
+after_tests
+---
+a single shell command to run after all tests have run
 
 launch_in_dev
 ---
