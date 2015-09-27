@@ -53,4 +53,5 @@ launch_in_ci:
  - All
 ```
 
-for more detail - look [here](https://github.com/airportyh/testem/blob/master/docs/config_file.md)
+for more detail - look in the md doc [here](https://github.com/airportyh/testem/blob/master/docs/config_file.md)
+and in the examples directory [here](https://github.com/airportyh/testem/tree/master/examples)
