@@ -4,12 +4,12 @@ Segments accepted in `testem.yml`
 framework
 ---
 test framework to load into context and absorb output from
- - `jasmin` : **default**. loads `jasmin` and `jasmin-html`, (which comes with `expect`)
+ - `jasmine` : **default**. loads `jasmine` and `jasmine-html`, (which comes with `expect`)
  - `mocha` - loads `mocha` for browser.  
  - `mochachai` - loads `mocha` for browser, and `chai` with it
  - `qunit` - loads `qunit` for browser.  
  - `buster` - loads mocha for browser.  
- - `jasmin2` - loads `jasmin2`, `jasmin2-html` and `jasmin2-boot`.
+ - `jasmine2` - loads `jasmine2`, `jasmine2-html` and `jasmine2-boot`.
  - `custom` - does not load any framework for you, except `testem`. everything you use on top of it should be part of `src_files`.
 
 To explore more - you can check the templates in the [./views](https://github.com/airportyh/testem/tree/master/views) directory, and see exactly what each of them loads
